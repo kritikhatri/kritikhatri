@@ -1,4 +1,4 @@
-<img width="100%" src="assets/banner.svg" alt="Kritika Khatri, where code meets fashion" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rounded&color=FBE3EB&height=190&text=Kritika%20Khatri&fontColor=141013&fontSize=56&fontAlignY=44&desc=where%20code%20meets%20fashion&descSize=18&descAlignY=70" alt="Kritika Khatri, where code meets fashion" />
 
 <br/>
 
